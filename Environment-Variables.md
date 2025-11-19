@@ -1,0 +1,1 @@
+Most things in Centra are configurable via Environment Variables.
