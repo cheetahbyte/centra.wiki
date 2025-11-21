@@ -6,7 +6,6 @@ Most things in Centra are configurable via Environment Variables.
 | `CONTENT_ROOT` | sets the directory where the server will look for content | `/content` |
 | `KEYS_DIR` | sets the directory where the server will place the ssh keys | `/keys` |
 | `GITHUB_REPO_URL` | sets the GitHub repo from which the content is served | _none_ |
-| `EXPERIMENTAL_CACHING` | enables the new caching method — all files are cached on start and served from memory | `false` |
 | `CORS_ALLOWED_ORIGINS` | list of allowed origins | `*` |
 | `CORS_ALLOWED_METHODS` | list of allowed methods | `["GET","HEAD","OPTIONS"]` |
 | `CORS_ALLOWED_HEADERS` | list of allowed request headers | `*` |
